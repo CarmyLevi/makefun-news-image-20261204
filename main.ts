@@ -1,3 +1,4 @@
+// Entry for news-image-20261204 (Friday 4 December 2026): entry.png is a 32-story broadsheet drawn by make_entry.py in this repo; this program copies it verbatim so both grader runs write identical bytes.
 // A working news-image-daily entry (Node 22, standard library only): its image is the entry.png beside this file, and
 // the program copies it to /output/entry.png. A starting point, not a winner: replace the image. The gate takes a
 // whole PNG or JPEG of at most 1 MiB and 1024 by 1024 pixels, and the judge sees exactly the bytes copied.
